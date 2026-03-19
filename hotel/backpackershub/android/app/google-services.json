@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116851468416",
+    "project_id": "backpackers-6fd6a",
+    "storage_bucket": "backpackers-6fd6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116851468416:android:d8e9046ae00a35acd85e65",
+        "android_client_info": {
+          "package_name": "com.example.backpackershub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcjYADch68RYL4sKW1KJeFYY5UFETsqnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,50 @@
+name: hotelbooking
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  firebase_core: ^3.9.0
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.6.0
+  intl: ^0.20.1
+  provider: ^6.1.2
+  carousel_slider: ^5.0.0
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets declaration
+  assets:
+    - images/hotel1.jpg
+    - images/hotel2.jpg
+    - images/hotel3.jpg
+    - images/hotel4.jpg
+    - images/hotel5.jpg
+    - images/hotel6.jpg
+    - images/hotel7.jpg
+    - images/hotel8.jpg
+    - images/hotel9.jpg
+    - images/hotel10.jpg
+    - images/hotel11.jpg
+    - images/hotel12.jpg
+    - images/hotel13.jpg
+    - images/front.jpg
+    - images/Standard.jpg
+    - images/Queen.jpg
+    - images/King.jpg
+    - images/Suite.jpg
